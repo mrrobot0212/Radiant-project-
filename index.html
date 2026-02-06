@@ -10,31 +10,45 @@
         crossorigin="anonymous" referrerpolicy="no-referrer" />
     <title>Radiant project</title>
 
- <style>
-    
+    <style>
 
+@keyframes keyglow{
+        0%{
+             box-shadow: 0px 0px 1px 0px rgba(0,0,255,0.1);
 
- 
- </style>
+        }
+        50%{
+            box-shadow: 0px 0px 2px 0px rgba(124, 124, 219, 0.2);
+        }
+       
+        100%{
+              box-shadow: 0px 0px 5px 8px rgba(0,0,255,0.3) ;
+        }
+
+    }
+    .key-glow{
+        animation:keyglow 3s  infinite
+    }
+    </style>
 
 </head>
 
 <body>
-
-    <section
+ 
+    <!-- <section
         class="bg-linear-115 from-[#fff1be] from-28% via-[#ee87cb] via-70% to-[#b060ff] rounded-2xl mx-2 my-2 md:pl-4">
 
         <nav class="flex justify-between  px-8 py-14 sm:px-6 py-20 2xl:max-w-350  mx-auto">
             <!-- right side -->
-            <div class=" flex gap-3 items-center">
+            <!-- <div class=" flex gap-3 items-center">
                 <i class="fa-solid fa-bath text-3xl"></i>
                 <span class="text-xl">
                     Radiant
                 </span>
-            </div>
+            </div> -->
             <!-- left side  -->
 
-            <div class=" flex">
+            <!-- <div class=" flex">
                 <div class="flex flex-col gap-1">
                     <div class="w-8 h-[3px] bg-black  lg:hidden">
 
@@ -55,13 +69,13 @@
                     <span class="mr-6"> Login</span>
                 </div>
             </div>
-        </nav>
+        </nav> -->
 
 
         <!-- hero section -->
 
 
-        <h1
+        <!-- <h1
             class="max-w-90 text-7xl font-semibold ml-6 mt-8 sm:text-8xl sm:max-w-120 md:text-9xl md:max-w-160 md:leading-27 md:w-full mt-16 xl:ml-10 2xl:ml-70">
             Close every deal.
         </h1>
@@ -76,70 +90,71 @@
                 class=" hover:curser-pointer bg-transparent py-2 font-semibold shadow-xl/50 border rounded-full py-2 px-5">
                 See Pricing</button>
         </div>
-    </section>
-
+    </section> -->
+ -->
 
 
 
     <!-- keybord section  -->
     <section>
 
-        <div class=" flex flex-col gap-2 px-20 py-30">
+        <div class=" flex flex-col gap-2 py-20">
 
             <div class=" mx-auto flex flex-col gap-2  pt-14 pl-16 pb-20 shadow-xl/30">
                 <!-- first  -->
                 <div class=" flex gap-1">
                     <div class="h-10 w-18  border rounded-tl-2xl rounded-md pl-2 pt-4 bg-gray-200 opacity-70">esc</div>
-                   <div class="text-center h-10 w-10 flex-col rounded-md border bg-gray-200  ">
-                       <img src="vactor(1).png" alt="image" class="h-[13px] w-[13px] mx-auto mt-1">
+                    <div class="text-center h-10 w-10 flex-col rounded-md border bg-gray-200  ">
+                        <img src="vactor(1).png" alt="image" class="h-[13px] w-[13px] mx-auto mt-1">
                         <div class="text-[10px]">F1</div>
                     </div>
                     <div class="text-center h-10 w-10 flex-col rounded-md border bg-gray-200  ">
-                       <img src="Vector (1).png" alt="image" class="h-[13px] w-[13px] mx-auto mt-1">
+                        <img src="Vector (1).png" alt="image" class="h-[13px] w-[13px] mx-auto mt-1">
                         <div class="text-[10px]">F2</div>
                     </div>
-                   <div class="text-center h-10 w-10 flex-col rounded-md border bg-gray-200  ">
-                       <img src="Vector (2).png" alt="image" class="h-[13px] w-[13px] mx-auto mt-1">
+                    <div class="text-center h-10 w-10 flex-col rounded-md border bg-gray-200  ">
+                        <img src="Vector (2).png" alt="image" class="h-[13px] w-[13px] mx-auto mt-1">
                         <div class="text-[10px] mt-[2px]">F3</div>
                     </div>
-                     <div class="text-center h-10 w-10 flex-col rounded-md border bg-gray-200  ">
-                       <img src="Vector (3).png" alt="image" class="h-[13px] w-[13px] mx-auto mt-1">
+                    <div class="text-center h-10 w-10 flex-col rounded-md border bg-gray-200  ">
+                        <img src="Vector (3).png" alt="image" class="h-[13px] w-[13px] mx-auto mt-1">
                         <div class="text-[10px]">F4</div>
                     </div>
-                     <div class="text-center h-10 w-10 flex-col rounded-md border bg-gray-200  ">
-                       <img src="Vector (4).png" alt="image" class="h-[14px] w-[10px] mx-auto mt-1">
+                    <div class="text-center h-10 w-10 flex-col rounded-md border bg-gray-200  ">
+                        <img src="Vector (4).png" alt="image" class="h-[14px] w-[10px] mx-auto mt-1">
                         <div class="text-[10px]">F5</div>
                     </div>
                     <div class="text-center h-10 w-10 flex-col rounded-md border bg-gray-200  ">
-                       <img src="Vector (5).png" alt="image" class="h-[10px] w-[10px] mx-auto mt-1">
+                        <img src="Vector (5).png" alt="image" class="h-[10px] w-[10px] mx-auto mt-1">
                         <div class="text-[10px] mt-1">F6</div>
                     </div>
                     <div class="text-center h-10 w-10 flex-col rounded-md border bg-gray-200  ">
-                       <img src="f7.png" alt="image" class="h-[10px] w-[14px] mx-auto mt-1">
+                        <img src="f7.png" alt="image" class="h-[10px] w-[14px] mx-auto mt-1">
                         <div class="text-[10px] mt-1">F7</div>
                     </div>
                     <div class="text-center h-10 w-10 flex-col rounded-md border bg-gray-200  ">
-                       <img src="vactor(1).png" alt="image" class="h-[13px] w-[13px] mx-auto mt-1">
+                        <img src="vactor(1).png" alt="image" class="h-[13px] w-[13px] mx-auto mt-1">
                         <div class="text-[10px]">F8</div>
                     </div>
                     <div class="text-center h-10 w-10 flex-col rounded-md border bg-gray-200  ">
-                       <img src="vactor(1).png" alt="image" class="h-[13px] w-[13px] mx-auto mt-1">
+                        <img src="vactor(1).png" alt="image" class="h-[13px] w-[13px] mx-auto mt-1">
                         <div class="text-[10px]">F9</div>
                     </div>
-                   <div class="text-center h-10 w-10 flex-col rounded-md border bg-gray-200  ">
-                     <i class="fa-solid fa-volume-off opacity-70"></i>
+                    <div class="text-center h-10 w-10 flex-col rounded-md border bg-gray-200  ">
+                        <i class="fa-solid fa-volume-off opacity-70"></i>
                         <div class="text-[10px]">F10</div>
                     </div>
                     <div class="text-center h-10 w-10 flex-col rounded-md border bg-gray-200  ">
-                     <i class="fa-solid fa-volume-low opacity-70"></i>
+                        <i class="fa-solid fa-volume-low opacity-70"></i>
                         <div class="text-[10px]">F11</div>
                     </div>
                     <div class="text-center h-10 w-10 flex-col rounded-md border bg-gray-200  ">
                         <i class="fa-solid fa-volume-high text-sm opacity-70"></i>
                         <div class="text-[10px]">F12</div>
                     </div>
-                   
-                    <div class="text-center h-10 w-10 rounded-md bg-gray-200 border text-[14px] pt-2"><i class="fa-solid fa-lock"></i></div>
+
+                    <div class="text-center h-10 w-10 rounded-md bg-gray-200 border text-[14px] pt-2"><i
+                            class="fa-solid fa-lock"></i></div>
 
                 </div>
                 <!-- secound -->
@@ -237,7 +252,10 @@
                     </div>
                     <div class="text-center h-10 w-10 rounded-md bg-gray-200 border text-[14px] pt-2 ">A</div>
                     <div class="text-center h-10 w-10 rounded-md bg-gray-200 border text-[14px] pt-2 ">S</div>
-                    <div class="text-center h-10 w-10 rounded-md bg-gray-200 border-[2px] text-[14px] pt-2 border-blue-500 hover:animate-bounce">D</div>
+                    <div
+                        class="text-center h-10 w-10 rounded-md bg-gray-200 border-[2px] text-[14px] pt-2 border-blue-500 
+                        key-glow hover:animate-bounce ">
+                        D</div>
                     <div class="text-center h-10 w-10 rounded-md bg-gray-200 border text-[14px] pt-2 ">F</div>
                     <div class="text-center h-10 w-10 rounded-md bg-gray-200 border text-[14px] pt-2 ">G</div>
                     <div class="text-center h-10 w-10 rounded-md bg-gray-200 border text-[14px] pt-2 ">H</div>
@@ -258,73 +276,78 @@
                 <!-- fifth -->
                 <div class="flex gap-1">
 
-                    <div class="text-center h-10 w-24 rounded-md bg-gray-200 pr-15 pt-5 border-[2px] text-[12px] border-blue-500 hover:animate-bounce ">shift</div>
-                  <div class="text-center h-10 w-10 rounded-md bg-gray-200 border text-[14px] pt-2 ">Z</div>
+                    <div
+                        class="text-center h-10 w-24 rounded-md bg-gray-200 pr-15 pt-5 border-[2px] text-[12px] border-blue-500 key-glow hover:animate-bounce">
+                        shift</div>
+                    <div class="text-center h-10 w-10 rounded-md bg-gray-200 border text-[14px] pt-2 ">Z</div>
                     <div class="text-center h-10 w-10 rounded-md bg-gray-200 border text-[14px] pt-2 ">X</div>
                     <div class="text-center h-10 w-10 rounded-md bg-gray-200 border text-[14px] pt-2 ">C</div>
                     <div class="text-center h-10 w-10 rounded-md bg-gray-200 border text-[14px] pt-2 ">V</div>
                     <div class="text-center h-10 w-10 rounded-md bg-gray-200 border text-[14px] pt-2 ">B</div>
                     <div class="text-center h-10 w-10 rounded-md bg-gray-200 border text-[14px] pt-2 ">N</div>
                     <div class="text-center h-10 w-10 rounded-md bg-gray-200 border text-[14px] pt-2 ">M</div>
-                    <div class="text-center h-10 w-10 flex-col rounded-md border bg-gray-200  ">
-                        <div class="text-[10px]"><</div>
-                        <div class="text-[17px]">,</div>
-                    </div>
-                    <div class="text-center h-10 w-10 flex-col rounded-md border bg-gray-200  ">
-                        <div class="text-[10px]">></div>
-                        <div class="text-[15px]">.</div>
-                    </div>
-                   <div class="text-center h-10 w-10 flex-col rounded-md border bg-gray-200  ">
-                        <div class="text-[12px]">?</div>
-                        <div class="text-[14px]">/</div>
-                    </div>
-                    <div class=" h-10 w-25 rounded-md bg-gray-200 pl-18 pt-5 border text-[12px]">shift</div>
-
-                </div>
-                <!-- sixth -->
-                <div class="flex gap-1">
-
-                    <div class=" h-10 w-10 flex-col rounded-md border bg-gray-200 ">
-                        <div class="text-[12px] ml-6">fn</div>
-                        <div class="text-[17px] ml-1 ">*</div>
-                    </div>
-                   <div class=" h-10 w-10 flex-col rounded-md border bg-gray-200 ">
-                        <img src="control.png" alt="" class="ml-6 mt-1 mb-3">
-                        <div class="text-[9px] ml-1 ">contron</div>
-                    </div>
-                    <div class=" h-10 w-10 flex-col rounded-md border bg-gray-200 ">
-                        <img src="option.png" alt="" class="ml-6 mt-1 mb-[9px]">
-                        <div class="text-[9px] ml-2 ">option</div>
-                    </div>
-                     <div class=" h-10 w-13 flex-col rounded-md border-[2px] bg-gray-200 border-blue-500 animate-float animate-glow">
-                        <img src="comand.png" alt="" class="ml-8 mt-1 mb-[9px] hover:animate-bounce ">
-                        <div class="text-[9px] ml-3 ">comand</div>
-                    </div>
-                   
-                     <div class="text-center h-10 w-54 rounded-md bg-gray-200 border text-[14px] pt-2 "></div>
-
-                   <div class=" h-10 w-13 flex-col rounded-md border bg-gray-200  ">
-                        <img src="comand.png" alt="" class="ml-8 mt-1 mb-[9px] ">
-                        <div class="text-[9px] ml-3 ">comand</div>
-                    </div>
-                   <div class=" h-10 w-10 flex-col rounded-md border bg-gray-200 ">
-                        <img src="option.png" alt="" class="ml-6 mt-1 mb-[9px]">
-                        <div class="text-[9px] ml-2 ">option</div>
-                    </div>
-                  <div class="text-center h-10 w-10 rounded-md bg-gray-200 border text-[14px] pt-2"><i class="fa-solid fa-angle-left"></i></div>
-
-                    <div class=" h-10 w-[46px] grid grid-rows-2 rounded-md border bg-gray-200 ">
-                      <i class="fa-solid fa-caret-up grid-row-1 mx-auto"></i>
+                    <div class="text-center h-10 w-10 flex-col rounded-md border bg-gray-200">
+                        </div>
                       
-                        <i class="fa-solid fa-sort-down grid-row-1 mx-auto"></i>
+                        <div class="text-center h-10 w-10 flex-col rounded-md border bg-gray-200  ">
+                            <div class="text-[10px]">></div>
+                            <div class="text-[15px]">.</div>
+                        </div>
+                        <div class="text-center h-10 w-10 flex-col rounded-md border bg-gray-200  ">
+                            <div class="text-[12px]">?</div>
+                            <div class="text-[14px]">/</div>
+                        </div>
+                        <div class=" h-10 w-25 rounded-md bg-gray-200 pl-18 pt-5 border text-[12px]">shift</div>
+
+                    </div>
+               
+                    <!-- sixth -->
+                    <div class="flex gap-1">
+
+                        <div class=" h-10 w-10 flex-col rounded-md border bg-gray-200 ">
+                            <div class="text-[12px] ml-6">fn</div>
+                            <div class="text-[17px] ml-1 ">*</div>
+                        </div>
+                        <div class=" h-10 w-10 flex-col rounded-md border bg-gray-200 ">
+                            <img src="control.png" alt="" class="ml-6 mt-1 mb-3">
+                            <div class="text-[9px] ml-1 ">contron</div>
+                        </div>
+                        <div class=" h-10 w-10 flex-col rounded-md border bg-gray-200 ">
+                            <img src="option.png" alt="" class="ml-6 mt-1 mb-[9px]">
+                            <div class="text-[9px] ml-2 ">option</div>
+                        </div>
+                        <div
+                            class=" h-10 w-13 flex-col rounded-md border-[2px] bg-gray-200 border-blue-500 animate-float animate-glow  key-glow">
+                            <img src="comand.png" alt="" class="ml-8 mt-1 mb-[9px] hover:animate-bounce  ">
+                            <div class="text-[9px] ml-3 ">comand</div>
+                        </div>
+
+                        <div class="text-center h-10 w-54 rounded-md bg-gray-200 border text-[14px] pt-2 "></div>
+
+                        <div class=" h-10 w-13 flex-col rounded-md border bg-gray-200  ">
+                            <img src="comand.png" alt="" class="ml-8 mt-1 mb-[9px] ">
+                            <div class="text-[9px] ml-3 ">comand</div>
+                        </div>
+                        <div class=" h-10 w-10 flex-col rounded-md border bg-gray-200 ">
+                            <img src="option.png" alt="" class="ml-6 mt-1 mb-[9px]">
+                            <div class="text-[9px] ml-2 ">option</div>
+                        </div>
+                        <div class="text-center h-10 w-10 rounded-md bg-gray-200 border text-[14px] pt-2"><i
+                                class="fa-solid fa-angle-left"></i></div>
+
+                        <div class=" h-10 w-[46px] flex flex-col items-center justify-center rounded-md border bg-gray-200 divide-y-1 ">
+                            <i class="fa-solid fa-caret-up w-[46px]  "></i>
+
+                            <i class="fa-solid fa-sort-down w-[46px] "></i>
+                        </div>
+
+                        <div class="text-center h-10 w-10 rounded-md bg-gray-200 border text-[14px] pt-2 "><i
+                                class="fa-solid fa-angle-right"></i></div>
+
                     </div>
 
-                   <div class="text-center h-10 w-10 rounded-md bg-gray-200 border text-[14px] pt-2 "><i class="fa-solid fa-angle-right"></i></div>
-
                 </div>
-
             </div>
-        </div>
 
     </section>
 
